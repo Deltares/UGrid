@@ -24,6 +24,7 @@ jobs:
       matrix:
         platform:
           - macos-15 # arm64 (free)
+          - macos-26 # arm64 (free)
         build_type:
           - Release
 
